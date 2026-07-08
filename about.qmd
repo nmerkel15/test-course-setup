@@ -1,0 +1,5 @@
+---
+title: "About"
+---
+
+This site a small analysis of the baby name data set.
